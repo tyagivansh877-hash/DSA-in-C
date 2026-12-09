@@ -12,3 +12,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Build and test
         run: make test CC=${{ matrix.compiler }}
+  sanitizers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Address and undefined behavior sanitizers
+        run: make sanitize CC=clang
