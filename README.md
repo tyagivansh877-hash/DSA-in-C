@@ -1,33 +1,31 @@
 # DSA in C
 
-A beginner-friendly C11 learning project with algorithm implementations, complexity analysis and automated tests.
+Beginner-friendly C11 algorithms and data structures with tests, complexity analysis and dry runs.
 
 ## Implemented
-- Linear search and binary search (first matching index)
-- Insertion sort, bubble sort and selection sort
-- Tests for duplicates, empty arrays, boundary values and sorted/reversed input
+- Linear and binary search; insertion, bubble and selection sort
+- Dynamic vector and LIFO stack; doubly and circular linked lists; ring queue
+- Merge sort, quicksort and heap sort
+- Binary search tree insertion and search
+- Linear probing hash table; adjacency-matrix BFS and DFS
+- Recursive factorial and rolling dynamic programming Fibonacci
 
 ## Run locally
-Install a C compiler and Make, then run:
-
 ```sh
 git clone https://github.com/tyagivansh877-hash/DSA-in-C.git
 cd DSA-in-C
 make test
 ```
+GitHub Actions runs both test suites with GCC and Clang on pushes and pull requests.
 
-## Structure
-- `include/`: public interfaces
-- `src/`: implementations
-- `tests/`: assertion-based tests
-- `docs/`: [complexity, dry runs and exercises](docs/searching-and-sorting.md)
+## Study notes
+- [Searching and sorting](docs/searching-and-sorting.md)
+- [Advanced data structures and algorithms](docs/advanced.md)
 
-## Roadmap (not yet implemented)
-- [ ] Dynamic arrays and linked lists
-- [ ] Stacks and queues
-- [ ] Merge sort, quicksort and heap sort
-- [ ] Trees and heaps
-- [ ] Hash tables
-- [ ] Graph traversal
+## Layout
+`include/` interfaces, `src/` implementations, `tests/` assertions, `docs/` learning notes.
+
+## Further exercises
+Standalone singly linked list, BST deletion and traversals, heap priority queue, hash deletion, adjacency lists and additional dynamic programming problems.
 
 This is an AI-assisted learning project. Review, run and understand the code before presenting it as your own work.
