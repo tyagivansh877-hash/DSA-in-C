@@ -1,6 +1,26 @@
-# DSA in C
+# DSA Toolkit & Algorithm Visualizer (C11)
+
+[![C tests](https://github.com/tyagivansh877-hash/DSA-in-C/actions/workflows/ci.yml/badge.svg)](https://github.com/tyagivansh877-hash/DSA-in-C/actions/workflows/ci.yml)
 
 Beginner-friendly C11 algorithms and data structures with tests, complexity analysis and dry runs.
+
+## Toolkit features
+- Interactive terminal menu and ASCII insertion-sort visualization
+- Reproducible seven-algorithm CPU-time benchmark with correctness checks and CSV output
+- Dijkstra shortest paths and Prim minimum spanning tree with a fictional route-planning demo
+- Counting sort with bounded range and negative integer support
+- AddressSanitizer and UndefinedBehaviorSanitizer target
+
+```sh
+make app
+./build/dsa_toolkit
+./build/dsa_toolkit visualize
+./build/dsa_toolkit benchmark 1000
+./build/dsa_toolkit route
+make sanitize CC=clang
+```
+
+[Toolkit guide, complexity and benchmark methodology](docs/toolkit.md)
 
 ## Implemented
 - Linear and binary search; insertion, bubble and selection sort
@@ -16,14 +36,14 @@ git clone https://github.com/tyagivansh877-hash/DSA-in-C.git
 cd DSA-in-C
 make test
 ```
-GitHub Actions runs all three test suites with GCC and Clang on pushes and pull requests.
+GitHub Actions runs all four test suites and CLI smoke tests with GCC and Clang on pushes and pull requests, plus a Clang sanitizer job.
 
 ## Study notes
 - [Searching and sorting](docs/searching-and-sorting.md)
 - [Advanced data structures and algorithms](docs/advanced.md)
 
 ## Layout
-`include/` interfaces, `src/` implementations, `tests/` assertions, `docs/` learning notes.
+`include/` interfaces, `src/` implementations, `tests/` assertions, `docs/` learning notes, `app/` terminal application.
 
 ## Nine learning phases
 1. Searching and basic sorting
